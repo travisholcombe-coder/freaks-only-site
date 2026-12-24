@@ -38,7 +38,8 @@ const schedule = [
 ]},
 { day: "FRI", slots: [
   { time: "12AM-8PM", show: "🎄 FREAKS ONLY XMAS" },
-  { time: "8PM-4AM", show: "AUX OUT" },
+  { time: "8PM-12AM", show: "AUX OUT" },
+  { time: "12AM-8AM", show: "FREAK PARADE" },
 ]},
 { day: "SAT", slots: [
   { time: "8AM-8PM", show: "FREAK PARADE" },

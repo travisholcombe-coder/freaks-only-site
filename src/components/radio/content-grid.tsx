@@ -32,18 +32,14 @@ const schedule = [
     { time: "8PM-12AM", show: "AUX OUT" },
     { time: "12AM-8AM", show: "FREAK PARADE" },
   ]},
-  { day: "THU", slots: [
-    { time: "8AM-12PM", show: "THE PERCOLATOR" },
-    { time: "12PM-8PM", show: "FREAK PARADE" },
-    { time: "8PM-12AM", show: "AUX OUT" },
-    { time: "12AM-8AM", show: "FREAK PARADE" },
-  ]},
-  { day: "FRI", slots: [
-    { time: "8AM-12PM", show: "THE PERCOLATOR" },
-    { time: "12PM-8PM", show: "FREAK PARADE" },
-    { time: "8PM-12AM", show: "AUX OUT" },
-    { time: "12AM-8AM", show: "FREAK PARADE" },
-  ]},
+{ day: "THU", slots: [
+  { time: "8AM-12PM", show: "THE PERCOLATOR" },
+  { time: "12PM-12AM", show: "🎄 FREAKS ONLY XMAS" },
+]},
+{ day: "FRI", slots: [
+  { time: "12AM-8PM", show: "🎄 FREAKS ONLY XMAS" },
+  { time: "8PM-4AM", show: "AUX OUT" },
+]},
 { day: "SAT", slots: [
   { time: "8AM-8PM", show: "FREAK PARADE" },
   { time: "8PM-4AM", show: "AUX OUT" },
